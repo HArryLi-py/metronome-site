@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>节拍器 · Android 练琴与跟谱</title>
+<meta name="description" content="滑动摆针调速，点按测出 BPM，跟着小节高亮练琴。了解这款 Android 节拍器，在线试试不同速度的视觉节拍。">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="site.css">
+</head>
+<body id="top">
+<header><div class="wrap nav">
+<a class="brand" href="#top"><img src="icon.svg" width="40" height="40" alt="">节拍器</a>
+<nav aria-label="主导航"><a href="#practice">跟谱练习</a><a href="#faq">常见问题</a></nav>
+<a class="chip" href="#download">下载 APK</a>
+</div></header>
+<main>
+<section class="wrap hero">
+<div class="lead">
+<div class="os"><svg viewBox="0 0 24 16" width="25" aria-hidden="true"><path fill="currentColor" d="M1 15a11 11 0 0 1 22 0"/><path stroke="currentColor" stroke-width="1.4" stroke-linecap="round" d="M7 6 4 1m13 5 3-5"/><g fill="white"><circle cx="7" cy="10" r="1.1"/><circle cx="17" cy="10" r="1.1"/></g></svg>Android 节拍器</div>
+<h1>练琴有节奏<span>跟谱不慌张</span></h1>
+<p>滑动摆针，找到舒服的速度。让高亮小节跟着节拍走，难练的几小节可以反复练。</p>
+<div class="actions"><a class="primary" href="#try"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M3 2Q3 0 5 1L16 8Q18 9 16 10L5 17Q3 18 3 16Z"/></svg>试试节拍</a><a class="more" href="#download">选择安卓版本</a></div>
+</div>
+<div class="show">
+<svg class="art" viewBox="0 0 560 560" aria-hidden="true">
+<g fill="#cfddff"><circle cx="280" cy="280" r="223"/>
+<g id="petals"><circle id="petal" cx="280" cy="124" r="97"/><use href="#petal" transform="rotate(30 280 280)"/><use href="#petal" transform="rotate(60 280 280)"/><use href="#petal" transform="rotate(90 280 280)"/><use href="#petal" transform="rotate(120 280 280)"/><use href="#petal" transform="rotate(150 280 280)"/></g>
+<use href="#petals" transform="rotate(180 280 280)"/></g>
+<g transform="rotate(-26 280 280)" fill="none" stroke="#4372e7" stroke-width="2"><ellipse cx="280" cy="280" rx="298" ry="118"/><circle cx="27" cy="218" r="7" fill="#4372e7"/></g>
+<path d="M435 60q4 41 44 46-40 4-44 45-5-41-45-45 40-5 45-46Z" fill="#ffb82c"/><path d="M493 132q3 19 21 22-18 2-21 21-3-19-21-21 18-3 21-22Z" fill="#255ae5"/>
+<path d="M81 139l-16-26m45 15-3-33m-44 66-30-12" stroke="#255ae5" stroke-linecap="round" stroke-width="7"/>
+</svg>
+<div class="phone"><img src="tempo.png" alt="节拍器实际界面，摆针指向 56 BPM，下方是拍号、细分与播放按钮"></div>
+<div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+</div>
+</section>
+<section id="try" class="wrap try">
+<div><h2>试试你的速度</h2><p>网页演示仅显示节拍，不发声。</p></div>
+<div class="demo">
+<div class="adjust"><button type="button" aria-label="降低速度" id="less">−</button><div><output for="speed">90</output> BPM</div><button type="button" aria-label="提高速度" id="more">+</button></div>
+<input type="range" id="speed" aria-label="每分钟拍数" min="40" max="240" value="90">
+</div>
+<div class="transport"><div id="beats" aria-hidden="true"><b></b><b></b><b></b><b></b></div><button id="toggle" type="button">开始</button></div>
+</section>
+<section id="download" class="wrap downloads" aria-labelledby="dl-title">
+<h2 id="dl-title">选一款节拍器</h2>
+<p>Android 7.0 及以上 · 两款可以同时安装，曲库和设置各自保存。</p>
+<aside class="notice"><strong>装过测试版？请先保留数据。</strong> 正式版签名已更换，无法直接覆盖测试版。卸载会清空曲库、标注、预设和歌单。请先保存原始文件并记录重要设置，再卸载对应的测试版。</aside>
+<div class="versions">
+<article>
+<div class="version-text"><h3>普通节拍器</h3>
+<p>摆针调速、点按测速，跟着高亮小节练琴。</p>
+<small>v1.0.1 · 1.4 MB · 正式版</small>
+<a class="primary" href="apk/metronome-1.0.1.apk" download="metronome-1.0.1.apk">下载普通版 APK</a></div>
+<div class="phone"><img src="tempo.png" alt="普通版的蓝色摆针调速界面" width="600" height="1024" loading="lazy"></div>
+</article>
+<article>
+<div class="version-text"><h3>鼓手节拍器</h3>
+<p>逐拍设置重音，练习静音和自动提速，排好演出歌单。</p>
+<small>v2.0.1 · 1.4 MB · 正式版</small>
+<a class="primary" href="apk/drummer-2.0.1.apk" download="drummer-2.0.1.apk">下载鼓手版 APK</a></div>
+<div class="phone"><img src="drummer.png" alt="鼓手版的薄荷绿逐拍设置界面" width="600" height="1024" loading="lazy"></div>
+</article>
+</div>
+<p class="safety">官网提供独立签名的 APK。手机可能提示核验安装来源，请按系统指引检查文件。若提示有风险，请暂停安装。</p><div class="docs"><a href="privacy.html">隐私政策</a><a href="changelog.html">更新记录</a><a href="SHA256SUMS.txt">SHA-256 校验值</a></div>
+</section>
+<section id="practice" class="wrap practice">
+<div class="library"><div class="phone"><img src="library.png" width="600" height="1024" loading="lazy" alt="跟谱练习里的吉他谱、钢琴谱、鼓谱三个分区"></div></div>
+<div><h2>一首歌，三种练法</h2>
+<h3>吉他、钢琴和鼓，各有一本谱</h3><p>同一首曲子，钢琴练到哪一小节、鼓用多快的速度，都可以分开记。</p>
+<h3>让节拍带着视线走</h3><p>导入自己的原创谱面，在手机上校对小节。开始练习后，当前小节会高亮，画面也会跟着滚动。</p>
+<h3>把难点单独拿出来</h3><p>选好 A 和 B 两个位置，让这一段循环。需要时间准备时，可以先数两小节再开始。</p></div>
+</section>
+<section id="faq" class="wrap faq"><h2>常见问题</h2>
+<div><details><summary>可以用这款节拍器测速度吗？</summary><p>可以。在 App 里跟着节奏连续轻点「点按测速」，就能估算 BPM，再用加减按钮微调。调速范围是 40 到 240 BPM。</p></details>
+<details><summary>练习时需要联网吗？</summary><p>节拍播放、曲库和小节定位都在 Android 设备上运行。曲库保存在本机，卸载前请留好谱面原件。</p></details>
+<details><summary>支持哪些乐谱文件？</summary><p>当前版本支持自己拥有完整权利的原创乐谱图片和 PDF，每份文件最多 48 MB，PDF 最多 30 页。只保存曲名和来源时，不会读取谱面。</p></details>
+<details><summary>手机能直接安装吗？</summary><p>请使用支持安卓应用的 Android 7.0 或更高版本设备。下载后，系统可能会核实安装来源并扫描安装包。如果出现风险提示，请先核对来源和文件校验值。不支持 APK 的设备无法直接安装。</p></details>
+<details><summary>以后能直接升级吗？</summary><p>旧测试版需要先保留资料、卸载后再安装。从本次正式版开始，同一款应用后续使用相同签名和更高版本号时可覆盖升级。普通版和鼓手版可同时安装，数据各自独立。</p></details></div>
+</section>
+</main>
+<footer class="wrap"><a href="#top" class="brand"><img src="icon.svg" width="30" height="30" alt="">节拍器</a><div class="docs"><a href="privacy.html">隐私政策</a><a href="changelog.html">更新记录</a><a href="SHA256SUMS.txt">SHA-256 校验值</a></div><a href="#top">回到顶部</a></footer>
+<script src="demo.js"></script>
+</body></html>

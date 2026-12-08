@@ -2,15 +2,15 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>节拍器 · Android 练琴与跟谱</title>
-<meta name="description" content="滑动摆针调速，点按测出 BPM，跟着小节高亮练琴。了解这款 Android 节拍器，在线试试不同速度的视觉节拍。">
+<title>节拍器 · Android 下载与 iOS 工程</title>
+<meta name="description" content="下载普通节拍器或鼓手节拍器的 Android 安装包，获取鼓手节拍器 iOS 工程。支持逐拍重音、节奏训练和小节高亮跟谱。">
 <link rel="icon" href="icon.svg"><link rel="stylesheet" href="site.css">
 </head>
 <body id="top">
 <header><div class="wrap nav">
 <a class="brand" href="#top"><img src="icon.svg" width="40" height="40" alt="">节拍器</a>
 <nav aria-label="主导航"><a href="#practice">跟谱练习</a><a href="#faq">常见问题</a></nav>
-<a class="chip" href="#download">下载 APK</a>
+<a class="chip" href="#download">下载</a>
 </div></header>
 <main>
 <section class="wrap hero">
@@ -18,7 +18,7 @@
 <div class="os"><svg viewBox="0 0 24 16" width="25" aria-hidden="true"><path fill="currentColor" d="M1 15a11 11 0 0 1 22 0"/><path stroke="currentColor" stroke-width="1.4" stroke-linecap="round" d="M7 6 4 1m13 5 3-5"/><g fill="white"><circle cx="7" cy="10" r="1.1"/><circle cx="17" cy="10" r="1.1"/></g></svg>Android 节拍器</div>
 <h1>练琴有节奏<span>跟谱不慌张</span></h1>
 <p>滑动摆针，找到舒服的速度。让高亮小节跟着节拍走，难练的几小节可以反复练。</p>
-<div class="actions"><a class="primary" href="#try"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M3 2Q3 0 5 1L16 8Q18 9 16 10L5 17Q3 18 3 16Z"/></svg>试试节拍</a><a class="more" href="#download">选择安卓版本</a></div>
+<div class="actions"><a class="primary" href="#try"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M3 2Q3 0 5 1L16 8Q18 9 16 10L5 17Q3 18 3 16Z"/></svg>试试节拍</a><a class="more" href="#download">查看下载</a></div>
 </div>
 <div class="show">
 <svg class="art" viewBox="0 0 560 560" aria-hidden="true">
@@ -43,7 +43,7 @@
 </section>
 <section id="download" class="wrap downloads" aria-labelledby="dl-title">
 <h2 id="dl-title">选一款节拍器</h2>
-<p>Android 7.0 及以上 · 两款可以同时安装，曲库和设置各自保存。</p>
+<p>安卓版支持 Android 7.0 及以上。普通版和鼓手版可以同时安装，曲库和设置各自保存。</p>
 <aside class="notice"><strong>装过测试版？请先保留数据。</strong> 正式版签名已更换，无法直接覆盖测试版。卸载会清空曲库、标注、预设和歌单。请先保存原始文件并记录重要设置，再卸载对应的测试版。</aside>
 <div class="versions">
 <article>
@@ -60,6 +60,12 @@
 <a class="primary" href="apk/drummer-2.4.0.apk" download="drummer-2.4.0.apk">下载鼓手版 APK</a></div>
 <div class="phone"><img src="drummer.png" alt="鼓手版的薄荷绿逐拍设置界面" width="600" height="1024" loading="lazy"></div>
 </article>
+<article class="ios-version">
+<div class="version-text"><h3>鼓手节拍器 · iOS</h3>
+<small>v1.1.0 · iOS 17 及以上 · Xcode 工程</small>
+<p>包含图标谱、五线鼓谱、图片和 PDF 跟谱练习，以及演出歌单。下载解压后，在 Mac 上用 Xcode 打开工程并运行。</p></div>
+<a class="primary" href="ios/drummer-ios-1.1.0.zip" download="drummer-ios-1.1.0.zip">下载 iOS 工程 ZIP</a>
+</article>
 </div>
 <p class="safety">官网提供独立签名的 APK。手机可能提示核验安装来源，请按系统指引检查文件。若提示有风险，请暂停安装。</p><div class="docs"><a href="privacy.html">隐私政策</a><a href="changelog.html">更新记录</a><a href="SHA256SUMS.txt">SHA-256 校验值</a></div>
 </section>
@@ -72,9 +78,9 @@
 </section>
 <section id="faq" class="wrap faq"><h2>常见问题</h2>
 <div><details><summary>可以用这款节拍器测速度吗？</summary><p>可以。在 App 里跟着节奏连续轻点「点按测速」，就能估算 BPM，再用加减按钮微调。调速范围是 40 到 240 BPM。</p></details>
-<details><summary>练习时需要联网吗？</summary><p>节拍播放、曲库和小节定位都在 Android 设备上运行。曲库保存在本机，卸载前请留好谱面原件。</p></details>
+<details><summary>练习时需要联网吗？</summary><p>节拍播放、曲库和小节定位都在设备上运行。曲库保存在本机，卸载前请留好谱面原件。</p></details>
 <details><summary>支持哪些乐谱文件？</summary><p>当前版本支持自己拥有完整权利的原创乐谱图片和 PDF，每份文件最多 48 MB，PDF 最多 30 页。只保存曲名和来源时，不会读取谱面。</p></details>
-<details><summary>手机能直接安装吗？</summary><p>请使用支持安卓应用的 Android 7.0 或更高版本设备。下载后，系统可能会核实安装来源并扫描安装包。如果出现风险提示，请先核对来源和文件校验值。不支持 APK 的设备无法直接安装。</p></details>
+<details><summary>手机能直接安装吗？</summary><p>Android 7.0 及以上的设备可以下载 APK 安装，系统可能会核实安装来源并扫描安装包。如果出现风险提示，请先核对来源和文件校验值。iPhone 和 iPad 的下载项是工程 ZIP，需要通过 Mac 上的 Xcode 签名并运行。</p></details>
 <details><summary>以后能直接升级吗？</summary><p>旧测试版需要先保留资料、卸载后再安装。已安装正式鼓手版的用户可直接覆盖安装 2.4.0，保留现有设置和曲库。普通版和鼓手版可同时安装，数据各自独立。</p></details></div>
 </section>
 </main>

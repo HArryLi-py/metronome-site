@@ -117,8 +117,8 @@ h1{font-size:clamp(2.6rem,11.5vw,4.1rem);margin:16px 0 18px}
 .version-text .primary{margin-top:14px;font-size:1rem;padding:14px 20px;text-align:center}
 .versions article:nth-child(2) .primary{background:#006754}
 .versions article:nth-child(2) .primary:hover{background:#004b3c}
-.versions .ios-version{grid-column:1 / -1;flex-wrap:wrap;gap:16px 28px;background:#edf1ff}
-.ios-version .version-text{flex:1 1 300px;height:auto}
+.versions .ios-version{flex-direction:column;align-items:flex-start;gap:16px;background:#edf1ff}
+.ios-version .version-text{height:auto}
 .ios-version .version-text p{max-width:44em;margin:12px 0 0}
 .ios-version small{margin-top:8px}
 .ios-version .primary{font-size:1rem;padding:14px 20px}
